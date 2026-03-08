@@ -16,7 +16,7 @@ OpenClaw Docker Linux skill：在 Linux 上通过 Docker 安装与排查 OpenCla
 将本仓库克隆到 skill 目录：
 
 ```bash
-git clone https://github.com/<your-username>/openclaw-docker-linux.git ~/.cursor/skills/openclaw-docker-linux
+git clone https://github.com/xcdd/OpenClaw-Docker-Install-Skill.git ~/.cursor/skills/OpenClaw-Docker-Install-Skill
 ```
 
 ## 目录结构
