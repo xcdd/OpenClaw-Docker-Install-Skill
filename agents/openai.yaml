@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenClaw Docker Linux"
+  short_description: "Install OpenClaw on Linux with Docker"
+  default_prompt: "Use $openclaw-docker-linux to connect to a Linux server, install OpenClaw with Docker, verify CLI hello-world response, resolve Control UI secure-context/device-identity blocks, optionally add IM plugins (such as Feishu), and debug pairing/auth issues live."
