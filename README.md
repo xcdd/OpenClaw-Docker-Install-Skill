@@ -31,6 +31,10 @@ git clone https://github.com/<your-username>/openclaw-docker-linux.git ~/.cursor
 
 ## 使用前提
 
-- Linux 目标主机（本地或通过 SSH 远程）
-- Docker Engine 与 Docker Compose v2
-- SSH 访问（远程部署时）
+- 准备好 Linux 系统主机，建议系统Debian或者Ubuntu。并且可以使用 SSH 访问。
+- （仅通过Docker安装方式）安装好 Docker Engine 与 Docker Compose v2 ，如果没有安装，该Skill会尝试引导安装
+
+## TODO
+
+- [ ] 引入 CLI 安装方式
+- [ ] 可视化安装进度
